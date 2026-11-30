@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* id selector */
+#heading{
+    color: blue;
+    background-color: rgb(167, 248, 167);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* class selector */
+.imgDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+/* element selector */
+
+/* p{
+    text-align: center;
+    color:purple;
+    font-size: 20px;
+} */
+
+
+body{
+    font-family: sans-serif;
+}
+
+.main{
+    min-height: 100vh;
+    padding: 30px ;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+
+header h3{
+      letter-spacing: 3px;
+      font-size: 18px;
+      padding:20px;
+      font-weight: bold;
+}
+
+header p{
+     font-size:16px;
+     letter-spacing: 3px;
+     font-weight: bold;
+
+}
+
+.card{
+    width: 380px;
+    min-height: 450px;
+    text-align: center;
+    padding: 45px;
+    margin: auto;
+    margin-bottom:150px;
+    border-radius: 20px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 5px 5px navy;
+}
+
+.card:hover{
+    transform: translate(-25px);
+    box-shadow: 0 15px 35px black;
+}
+
+.card h4 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+.card h1{
+    font-size:45px;
+    margin: 15px;
+}
+.card h2{
+    font-size: 25px;
+    margin: 15px;
+}
+.card p{
+    font-size: 15px;
+}
+.details{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.details div{
+    text-align: center;
+} 
+
+.card button{
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    background:blueviolet ;
+    color: white;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.card button:hover{
+    background:#6035C4;
+}
