@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.offers{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
+    background-color: rgb(62, 57, 57);
+    border-radius: 15px;
+    margin: 40px 80px;
+}
+
+.offerContent h1{
+    color: white;
+    font-size: 35px;
+    max-width: 300px;
+}
+
+.offerContent p{
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.offerContent button{
+    background-color: coral;
+    color: white;
+    border: 3px dotted white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.offerBadge{
+    width: 140px;
+    height: 140px;
+    background-color: coral;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(30deg);
+}
+
+.offerBadge h1{
+    font-size: 38px;
+}
+
+.offerBadge p{
+    font-size: 16px;
+    font-weight: bold;
+}

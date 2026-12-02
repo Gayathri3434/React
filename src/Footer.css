@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    background-color: rgb(40, 35, 35);
+    color: white;
+    padding: 40px 80px;
+    border-radius: 15px;
+}
+
+.footerBrand{
+    width:40%
+}
+
+.footerBrand h2{
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.footerBrand h2 span{
+    color: coral;
+}
+
+.footerBrand p{
+    font-size: 14px;
+    color: gray;
+}
+
+.footerContact h3{
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footerContact p{
+    font-size: 14px;
+    color:gray;
+    margin-bottom: 12px;
+}
