@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background: linear-gradient(135deg, #0B1220, #172554);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.count-card{
+  width: 500px;
+  padding: 30px 35px;
+  margin:45px;
+  text-align: center;
+  border: 2px solid #77704a;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,215,0,0.12);
+  color: white;
+}
+
+.task-title{
+    background:#2563EB;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.count-card h2{
+    color: white;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.count-label{
+    color:rgb(203, 202, 202);
+    margin-bottom: 30px;
+    font-size: 25px;
+}
+
+.count-num{
+    color:#71c7ec;
+    font-size: 90px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 13px rgb(235, 235, 217);
+}
+
+.count-card button{
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.increment {
+    background:green;
+    color: white;
+    font-weight:bold;
+}
+
+.decrement {
+    background: red;
+    color: white;
+    font-weight:bold;
+
+}
+
+.reset {
+    background:gray;
+    color: white;
+    font-weight:bold;
+
+}
+
+.increment:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px yellow;
+}
+
+.decrement:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px rgb(226, 169, 169);
+}
+
+.reset:hover {
+    transform: scale(1.04);
+    background: white;
+}
