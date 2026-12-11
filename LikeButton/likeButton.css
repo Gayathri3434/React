@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(18, 18, 45);
+    font-family:sans-serif;
+}
+
+.like-card{
+    width:430px;
+    height: 350px;
+    padding:40px 20px;
+    border: 1px solid gray;
+    border-radius: 12px;
+    margin: 80px auto;
+    text-align: center;
+    color: white;
+    transition: all;
+}
+.card{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    border:1px solid gold;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.like-card:hover{
+          box-shadow: 0 0 5px white;
+}
+
+.card:hover{
+    border-color: rgb(244, 52, 154);
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px rgb(236, 94, 165);
+}
